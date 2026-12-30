@@ -1,0 +1,9 @@
+[submodule "Model"]
+	path = Model
+	url = ../GallopingSIM-HGFEM-Model.git
+[submodule "ElementCalculator"]
+	path = ElementCalculator
+	url = ../GallopingSIM-HGFEM-ElementCalculator.git
+[submodule "Task"]
+	path = Task
+	url = ../GallopingSIM-HGFEM-Task.git
